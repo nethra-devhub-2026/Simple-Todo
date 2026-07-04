@@ -1,27 +1,76 @@
-/* Write your CSS here */
-.container {
-  background-color: #ffc2a0;
+.simple-todos-container {
   min-height: 100vh;
-  padding: 30px;
+  background-color: #ffc2a0;
   display: flex;
   justify-content: center;
   align-items: center;
+  padding: 30px;
 }
 
 .todos-card {
+  width: 90%;
+  max-width: 900px;
   background-color: #ffffff;
-  border-radius: 10px;
-  padding: 30px;
-  width: 500px;
+  border-radius: 16px;
+  padding: 35px;
 }
 
 .heading {
-  text-align: center;
   color: #ff8542;
-  font-family: "Roboto";
+  font-family: 'Roboto';
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.input-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 10px;
+}
+
+.todo-input {
+  width: 70%;
+  height: 40px;
+  border: 1px solid #b5b7c4;
+  border-radius: 4px;
+  padding-left: 12px;
+  outline: none;
+  font-size: 16px;
+}
+
+.add-button {
+  height: 40px;
+  width: 90px;
+  border: none;
+  border-radius: 5px;
+  background-color: #ff8542;
+  color: #ffffff;
+  cursor: pointer;
+  font-family: 'Roboto';
 }
 
 .todos-list {
   list-style-type: none;
   padding-left: 0;
+  margin: 0;
+}
+
+@media screen and (max-width: 767px) {
+  .todos-card {
+    padding: 20px;
+  }
+
+  .input-container {
+    flex-direction: column;
+  }
+
+  .todo-input {
+    width: 100%;
+  }
+
+  .add-button {
+    width: 100%;
+  }
 }
